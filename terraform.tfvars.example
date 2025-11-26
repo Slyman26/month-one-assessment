@@ -1,0 +1,5 @@
+region = "eu-north-1"
+instance_type_bastion = "t3.micro"
+instance_type_web     = "t3.micro"
+instance_type_db      = "t3.small"
+my_ip = "102.88.104.74/32"
